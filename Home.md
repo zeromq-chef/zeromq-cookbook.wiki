@@ -5,7 +5,8 @@
 
 ## PartI. Learning to Work with 0MQ  
 
-
+[1.1 Basics](https://github.com/zeromq-chef/zeromq-cookbook/wiki/1.1-Basics)  
+[1.1 A Minor Note on Strings](https://github.com/zeromq-chef/zeromq-cookbook/wiki/1.1-A-Minor-Note-on-Strings)  
 
 ## PartII. Software Engineering Using 0MQ  
 
@@ -16,4 +17,5 @@
 
 -----
 # 기타
-[Build 환경 구축](https://github.com/zeromq-chef/zeromq-cookbook/wiki/00.01-빌드-환경-구축)
+[Build 환경 구축](https://github.com/zeromq-chef/zeromq-cookbook/wiki/00.01-빌드-환경-구축)  
+[용어 정리](https://github.com/zeromq-chef/zeromq-cookbook/wiki/용어-정리)  
