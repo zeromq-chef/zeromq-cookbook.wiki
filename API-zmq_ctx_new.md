@@ -1,11 +1,16 @@
 > [[HOME]](https://github.com/zeromq-chef/zeromq-cookbook/wiki/home)  
 
-# zmq_ctx_new
-create new 0MQ context
+# zmq_ctx_new(3)
+
+
+### NAME
+zmq_ctx_new - create new 0MQ context
 
 
 ### SYNOPSIS
-*void *zmq_ctx_new ();*
+```c
+void *zmq_ctx_new ();
+```
 
 
 ### DESCRIPTION
@@ -21,7 +26,8 @@ the caller.
 
 ### RETURN VALUE
 The _zmq_ctx_new()_ function shall return an opaque handle to the newly created
-'context' if successful. Otherwise it shall return NULL and set 'errno' to one
+'context' if successful.  
+Otherwise it shall return NULL and set 'errno' to one
 of the values defined below.  
 
 
