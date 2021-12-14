@@ -14,7 +14,9 @@
 
 -----
 # API  
-[zmq_ctx_new](api-documentation/#zmq_ctx_destroy(3))
+[zmq_ctx_new](api-zmq_ctx_new)
+[zmq_ctx_destroy](api-zmq_ctx_destroy)
+
 
 -----
 # 기타
