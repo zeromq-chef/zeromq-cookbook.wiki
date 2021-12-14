@@ -5,8 +5,9 @@
 
 ## PartI. Learning to Work with 0MQ  
 
-[1.1 Basics](https://github.com/zeromq-chef/zeromq-cookbook/wiki/1.1-Basics)  
-[1.1 A Minor Note on Strings](https://github.com/zeromq-chef/zeromq-cookbook/wiki/1.1-A-Minor-Note-on-Strings)  
+[1 Basics](https://github.com/zeromq-chef/zeromq-cookbook/wiki/1-Basics)  
+[1.1 Hello World (REQ-REP pattern)](https://github.com/zeromq-chef/zeromq-cookbook/wiki/1.1-Hello-World-(REQ-REP))  
+[1.2 A Minor Note on Strings](https://github.com/zeromq-chef/zeromq-cookbook/wiki/1.2-A-Minor-Note-on-Strings)  
 
 ## PartII. Software Engineering Using 0MQ  
 
