@@ -10,7 +10,7 @@ zmq_ctx_term - terminate a 0MQ context
 
 ### SYNOPSIS
 ```c
-*int zmq_ctx_term (void '*context');*
+int zmq_ctx_term (void *context);
 ```
 
 
