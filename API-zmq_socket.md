@@ -19,14 +19,15 @@ The newly created socket is initially unbound, and not associated with any endpo
 In order to establish a message flow a socket must first be connected to at least one endpoint with linkzmq:zmq_connect[3],  
 or at least one endpoint must be created for accepting incoming connections with linkzmq:zmq_bind[3].
 
-* Key differences to conventional sockets
+- Key differences to conventional sockets
 
-Generally speaking,  
-conventional sockets present a _synchronous_ interface to either connection-oriented reliable byte streams (SOCK_STREAM),  
-or connection-less unreliable datagrams (SOCK_DGRAM). In comparison,  
-0MQ sockets present an abstraction of an asynchronous _message queue_,  
-with the exact queueing semantics depending on the socket type in use.  
-Where conventional sockets transfer streams of bytes or discrete datagrams, 0MQ sockets transfer discrete _messages_.  
+    Generally speaking,  
+    conventional sockets present a _synchronous_ interface to either connection-oriented reliable byte streams (SOCK_STREAM),  
+    or connection-less unreliable datagrams (SOCK_DGRAM).  
+    In comparison,  
+    0MQ sockets present an abstraction of an asynchronous _message queue_,  
+    with the exact queueing semantics depending on the socket type in use.  
+    Where conventional sockets transfer streams of bytes or discrete datagrams, 0MQ sockets transfer discrete _messages_.  
 
 0MQ sockets being _asynchronous_ means that the timings of the physical connection setup and tear down,  
 reconnect and effective delivery are transparent to the user and organized by 0MQ itself.  
@@ -182,7 +183,8 @@ Action in mute state:: Drop
       Outgoing routing strategy:: N/A  
 
 
-- Publish-subscribe pattern
+### Publish-subscribe pattern
+
     The publish-subscribe pattern is used for one-to-many distribution of data from
     a single _publisher_ to multiple _subscribers_ in a fan out fashion.
 
@@ -250,7 +252,7 @@ Action in mute state:: Drop
     Outgoing routing strategy:: N/A
     Action in mute state:: Drop
 
-    - Pipeline pattern
+### Pipeline pattern
     The pipeline pattern is used for distributing data to _nodes_ arranged in
     a pipeline. Data always flows down the pipeline, and each stage of the pipeline
     is connected to at least one _node_. When a pipeline stage is connected to
@@ -285,7 +287,7 @@ Action in mute state:: Drop
     connected upstream _nodes_. The _zmq_send()_ function is not implemented for
     this socket type.
 
-    -  .Summary of ZMQ_PULL characteristics
+    - Summary of ZMQ_PULL characteristics
     Compatible peer sockets:: 'ZMQ_PUSH'
     Direction:: Unidirectional
     Send/receive pattern:: Receive only
@@ -293,8 +295,8 @@ Action in mute state:: Drop
     Outgoing routing strategy:: N/A
     Action in mute state:: Block
 
-    - Scatter-gather pattern
-        - The scatter-gather pattern is the thread-safe version of the pipeline pattern.
+### Scatter-gather pattern
+        The scatter-gather pattern is the thread-safe version of the pipeline pattern.
         The scatter-gather pattern is used for distributing data to _nodes_ arranged in
         a pipeline. Data always flows down the pipeline, and each stage of the pipeline
         is connected to at least one _node_. When a pipeline stage is connected to
@@ -341,7 +343,7 @@ Action in mute state:: Drop
     Outgoing routing strategy:: N/A
     Action in mute state:: Block
 
-    - Exclusive pair pattern
+### Exclusive pair pattern
     The exclusive pair pattern is used to connect a peer to precisely one other
     peer. This pattern is used for inter-thread communication across the inproc
     transport.
@@ -375,7 +377,7 @@ Action in mute state:: Drop
     Outgoing routing strategy:: N/A
     Action in mute state:: Block
 
-    - Peer-to-peer pattern  
+### Peer-to-peer pattern  
     The peer-to-peer pattern is used to connect a peer to multiple peers.
     Peer can both connect and bind and mix both of them with the same socket.
     The peer-to-peer pattern is useful to build peer-to-peer networks (e.g zyre, bitcoin, torrent)
@@ -410,7 +412,7 @@ Action in mute state:: Drop
     Incoming routing strategy:: Fair-queued
     Action in mute state:: Return EAGAIN
 
-    - Channel pattern
+### Channel pattern
     The channel pattern is the thread-safe version of the exclusive pair pattern.  
     The channel pattern is used to connect a peer to precisely one other peer.  
     This pattern is used for inter-thread communication across the inproc transport.
@@ -447,7 +449,7 @@ Action in mute state:: Drop
     Outgoing routing strategy:: N/A
     Action in mute state:: Block
 
-    - Native Pattern  
+### Native Pattern  
     The native pattern is used for communicating with TCP peers and allows  
     asynchronous requests and replies in either direction.  
 
@@ -485,7 +487,7 @@ Action in mute state:: Drop
     Incoming routing strategy:: Fair-queued
     Action in mute state:: EAGAIN
 
-    - Request-reply pattern
+### Request-reply pattern
     The request-reply pattern is used for sending requests from a ZMQ_REQ _client_  
     to one or more ZMQ_REP _services_, and receiving subsequent replies to each request sent.  
 
