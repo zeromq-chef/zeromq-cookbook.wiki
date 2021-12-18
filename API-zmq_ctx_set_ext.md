@@ -40,8 +40,8 @@ created for the internal context's thread pool.
 
 
 ### RETURN VALUE
-The _zmq_ctx_set_ext()_ function returns zero if successful. Otherwise it
-returns `-1` and sets errno to one of the values defined below.
+The _zmq_ctx_set_ext()_ function returns zero if successful.  
+Otherwise it returns `-1` and sets errno to one of the values defined below.
 
 
 ### ERRORS
