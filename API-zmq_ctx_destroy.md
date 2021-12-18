@@ -48,9 +48,9 @@ it shall return `-1` and set 'errno' to one of the values defined below.
 
 ### ERRORS
 *EFAULT*::  
-The provided 'context' was invalid.
+The provided 'context' was invalid.  
 *EINTR*::  
-Termination was interrupted by a signal. It can be restarted if needed.
+Termination was interrupted by a signal. It can be restarted if needed.  
 
 
 ### SEE ALSO
