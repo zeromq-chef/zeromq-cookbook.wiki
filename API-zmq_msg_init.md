@@ -18,12 +18,12 @@ The _zmq_msg_init()_ function shall initialise the message object referenced by
 'msg' to represent an empty message.  This function is most useful when called
 before receiving a message with _zmq_msg_recv()_.
 
-CAUTION: Never access 'zmq_msg_t' members directly, instead always use the
-_zmq_msg_ family of functions.
+> CAUTION:  
+  Never access 'zmq_msg_t' members directly, instead always use the _zmq_msg_ family of functions.
 
-CAUTION: The functions _zmq_msg_init()_, _zmq_msg_init_data()_,
-_zmq_msg_init_size()_ and _zmq_msg_init_buffer()_ are mutually exclusive.
-Never initialise the same 'zmq_msg_t' twice.
+> CAUTION:  
+  The functions _zmq_msg_init()_, _zmq_msg_init_data()_, _zmq_msg_init_size()_ and _zmq_msg_init_buffer()_ are mutually exclusive.  
+  Never initialise the same 'zmq_msg_t' twice.
 
 
 ### RETURN VALUE
