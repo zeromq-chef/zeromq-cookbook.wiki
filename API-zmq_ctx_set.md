@@ -130,8 +130,8 @@ the system call "nice" will be used to set the nice value to -20 (max priority) 
 
 
 ### RETURN VALUE
-The _zmq_ctx_set()_ function returns zero if successful. Otherwise it
-returns `-1` and sets 'errno' to one of the values defined below.
+The _zmq_ctx_set()_ function returns zero if successful.  
+Otherwise it returns `-1` and sets 'errno' to one of the values defined below.
 
 
 ### ERRORS
