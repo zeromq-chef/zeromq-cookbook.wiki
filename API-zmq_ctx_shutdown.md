@@ -11,7 +11,7 @@ zmq_ctx_shutdown - shutdown a 0MQ context
 
 ### SYNOPSIS
 ```c
-*int zmq_ctx_shutdown (void '*context');*
+int zmq_ctx_shutdown (void *context);
 ```
 
 
