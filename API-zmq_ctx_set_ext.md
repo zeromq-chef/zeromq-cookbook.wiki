@@ -33,10 +33,9 @@ created for the internal context's thread pool.
     This option is useful to help  debugging done via "top -H" or "gdb"; in case multiple processes on the system are using ZeroMQ it is useful to provide through this context option an application-specific prefix to distinguish ZeroMQ background threads that belong to different processes.  
     This option only applies before creating any sockets on the context.
 
-  - [horizontal]  
-        Option value type:: character string  
-        Option value unit:: N/A  
-        Default value:: empty string  
+  - Option value type:: character string  
+    Option value unit:: N/A  
+    Default value:: empty string  
 
 
 ### RETURN VALUE
