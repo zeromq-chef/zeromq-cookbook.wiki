@@ -27,8 +27,7 @@ The _zmq_ctx_set()_ function accepts the following options:
       When 'ZMQ_BLOCKY' is set to false, all new sockets are given a linger timeout of zero. 
       You must still close all sockets before calling zmq_ctx_term.
 
-  - [horizontal]  
-        Default value:: true (old behavior)
+  - Default value:: true (old behavior)
 
 
 - ZMQ_IO_THREADS: Set number of I/O threads
@@ -36,8 +35,7 @@ The _zmq_ctx_set()_ function accepts the following options:
       If your application is using only the 'inproc' transport for messaging you may set this to zero, otherwise set it to at least one.  
       This option only applies before creating any sockets on the context.
 
-  - [horizontal]  
-        Default value:: 1
+  - Default value:: 1
 
 
 - ZMQ_THREAD_SCHED_POLICY: Set scheduling policy for I/O threads
@@ -46,8 +44,7 @@ The _zmq_ctx_set()_ function accepts the following options:
       Supported values for this option can be found in sched.h file, or at http://man7.org/linux/man-pages/man2/sched_setscheduler.2.html.  
       This option only applies before creating any sockets on the context.
 
-  - [horizontal]  
-        Default value:: -1
+  - Default value:: -1
 
 
 - ZMQ_THREAD_PRIORITY: Set scheduling priority for I/O threads
@@ -58,8 +55,7 @@ the system call "nice" will be used to set the nice value to -20 (max priority) 
       Details can be found in sched.h file, or at http://man7.org/linux/man-pages/man2/sched_setscheduler.2.html.  
       This option only applies before creating any sockets on the context.
 
-  - [horizontal]  
-        Default value:: -1
+  - Default value:: -1
 
 
 - ZMQ_THREAD_AFFINITY_CPU_ADD: Add a CPU to list of affinity for I/O threads
@@ -68,8 +64,7 @@ the system call "nice" will be used to set the nice value to -20 (max priority) 
     This option only applies before creating any sockets on the context.
     The default affinity list is empty and means that no explicit CPU-affinity will be set on internal context's threads.
 
-  -  [horizontal]  
-        Default value:: -1
+  -  Default value:: -1
 
 
 - ZMQ_THREAD_AFFINITY_CPU_REMOVE: Remove a CPU to list of affinity for I/O threads
@@ -78,8 +73,7 @@ the system call "nice" will be used to set the nice value to -20 (max priority) 
     This option only applies before creating any sockets on the context.
     The default affinity list is empty and means that no explicit CPU-affinity will be set on internal context's threads.
 
-  - [horizontal]  
-        Default value:: -1
+  - Default value:: -1
 
 
 - ZMQ_THREAD_NAME_PREFIX: Set name prefix for I/O threads
@@ -88,17 +82,15 @@ the system call "nice" will be used to set the nice value to -20 (max priority) 
     This option is useful to help  debugging done via "top -H" or "gdb"; in case multiple processes on the system are using ZeroMQ it is useful to provide through this context option an application-specific prefix to distinguish ZeroMQ background threads that belong to different processes.
     This option only applies before creating any sockets on the context.
 
-  - [horizontal]  
-        Default value:: -1
+  - Default value:: -1
 
 
 
 - ZMQ_MAX_MSGSZ: Set maximum message size
   - The 'ZMQ_MAX_MSGSZ' argument sets the maximum allowed size of a message sent in the context. You can query the maximal allowed value with linkzmq:zmq_ctx_get[3] using the 'ZMQ_MAX_MSGSZ' option.
 
-  - [horizontal]  
-        Default value:: INT_MAX  
-        Maximum value:: INT_MAX  
+  - Default value:: INT_MAX  
+    Maximum value:: INT_MAX  
 
 
 - ZMQ_ZERO_COPY_RECV: Specify message decoding strategy
@@ -108,16 +100,14 @@ the system call "nice" will be used to set the nice value to -20 (max priority) 
     You can query the value of this option with linkzmq:zmq_ctx_get[3] using the 'ZMQ_ZERO_COPY_RECV' option.  
     NOTE: in DRAFT state, not yet available in stable releases.  
 
-  - [horizontal]  
-        Default value:: 1
+  - Default value:: 1
 
 
 - ZMQ_MAX_SOCKETS: Set maximum number of sockets
   - The 'ZMQ_MAX_SOCKETS' argument sets the maximum number of sockets allowed on the context.  
     You can query the maximal allowed value with linkzmq:zmq_ctx_get[3] using the 'ZMQ_SOCKET_LIMIT' option.  
 
-  - [horizontal]  
-        Default value:: 1023
+  - Default value:: 1023
 
 
 - ZMQ_IPV6: Set IPv6 option
@@ -125,8 +115,7 @@ the system call "nice" will be used to set the nice value to -20 (max priority) 
     A value of `1` means IPv6 is enabled, while `0` means the socket will use only IPv4.  
     When IPv6 is enabled, a socket will connect to, or accept connections from, both IPv4 and IPv6 hosts.  
 
-  - [horizontal]  
-        Default value:: 0
+  - Default value:: 0
 
 
 ### RETURN VALUE
@@ -141,7 +130,7 @@ The requested option _option_name_ is unknown.
 
 ### EXAMPLE
 ```c
-// .Setting a limit on the number of sockets
+// Setting a limit on the number of sockets
 
 void *context = zmq_ctx_new ();
 zmq_ctx_set (context, ZMQ_MAX_SOCKETS, 256);
