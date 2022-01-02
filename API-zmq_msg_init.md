@@ -9,7 +9,7 @@ zmq_msg_init - initialise empty 0MQ message
 
 ### SYNOPSIS
 ```c
-int zmq_msg_init (zmq_msg_t '*msg');
+int zmq_msg_init (zmq_msg_t *msg);
 ```
 
 
