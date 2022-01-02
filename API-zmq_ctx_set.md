@@ -9,8 +9,10 @@ zmq_ctx_set - set context options
 
 
 ### SYNOPSIS
-int zmq_ctx_set (void *context, int option_name, int option_value);
 
+```C
+int zmq_ctx_set (void *context, int option_name, int option_value);
+```
 
 ### DESCRIPTION
 The _zmq_ctx_set()_ function shall set the option specified by the
