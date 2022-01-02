@@ -10,7 +10,7 @@ zmq_msg_init_buffer - initialise 0MQ message with buffer copy
 
 ### SYNOPSIS
 ```C
-int zmq_msg_init_buffer (zmq_msg_t '*msg', const void '*buf', size_t 'size');
+int zmq_msg_init_buffer (zmq_msg_t *msg, const void *buf, size_t size);
 ```
 
 
