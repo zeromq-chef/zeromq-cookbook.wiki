@@ -9,7 +9,7 @@ zmq_close - close 0MQ socket
 
 ### SYNOPSIS
 ```c
-int zmq_close (void '*socket');
+int zmq_close (void *socket);
 ```
 
 
