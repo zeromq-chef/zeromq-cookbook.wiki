@@ -9,7 +9,7 @@ zmq_msg_send - send a message part on a socket
 
 ### SYNOPSIS
 ```c
-int zmq_msg_send (zmq_msg_t '*msg', void '*socket', int 'flags');
+int zmq_msg_send (zmq_msg_t *msg, void *socket, int flags);
 ```
 
 
