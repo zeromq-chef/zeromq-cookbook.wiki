@@ -19,46 +19,34 @@ The newly created socket is initially unbound, and not associated with any endpo
 In order to establish a message flow a socket must first be connected to at least one endpoint with linkzmq:zmq_connect[3],  
 or at least one endpoint must be created for accepting incoming connections with linkzmq:zmq_bind[3].
 
-- Key differences to conventional sockets
+- Key differences to conventional sockets  
+    Generally speaking, conventional sockets present a _synchronous_ interface to either connection-oriented reliable byte streams (SOCK_STREAM), or connection-less unreliable datagrams (SOCK_DGRAM).  
+    In comparison,  0MQ sockets present an abstraction of an asynchronous _message queue_, with the exact queueing semantics depending on the socket type in use. Where conventional sockets transfer streams of bytes or discrete datagrams, 0MQ sockets transfer discrete _messages_.  
 
-    Generally speaking,  
-    conventional sockets present a _synchronous_ interface to either connection-oriented reliable byte streams (SOCK_STREAM),  
-    or connection-less unreliable datagrams (SOCK_DGRAM).  
-    In comparison,  
-    0MQ sockets present an abstraction of an asynchronous _message queue_,  
-    with the exact queueing semantics depending on the socket type in use.  
-    Where conventional sockets transfer streams of bytes or discrete datagrams, 0MQ sockets transfer discrete _messages_.  
+    0MQ sockets being _asynchronous_ means that the timings of the physical connection setup and tear down,  
+ reconnect and effective delivery are transparent to the user and organized by 0MQ itself.  
 
-0MQ sockets being _asynchronous_ means that the timings of the physical connection setup and tear down,  
-reconnect and effective delivery are transparent to the user and organized by 0MQ itself.  
-Further, messages may be _queued_ in the event that a peer is unavailable to receive them.  
+    Further, messages may be _queued_ in the event that a peer is unavailable to receive them.  
 
-Conventional sockets allow only strict one-to-one (two peers), 
-many-to-one (many clients, one server), or in some cases one-to-many (multicast) relationships.  
+    Conventional sockets allow only strict one-to-one (two peers), many-to-one (many clients, one server), or in some cases one-to-many (multicast) relationships.  
 
-With the exception of 'ZMQ_PAIR' and 'ZMQ_CHANNEL',  
-0MQ sockets may be connected *to multiple endpoints* using _zmq_connect()_, while simultaneously accepting incoming connections *from multiple endpoints* bound to the socket using _zmq_bind()_, thus allowing many-to-many relationships.  
+    With the exception of 'ZMQ_PAIR' and 'ZMQ_CHANNEL', 0MQ sockets may be connected *to multiple endpoints* using _zmq_connect()_, while simultaneously accepting incoming connections *from multiple endpoints* bound to the socket using _zmq_bind()_, thus allowing many-to-many relationships.  
 
-* Thread safety
+- Thread safety  
+    0MQ has both thread safe socket type and _not_ thread safe socket types. Applications MUST NOT use a _not_ thread safe socket from multiple threads under any circumstances. Doing so results in undefined behaviour.  
 
-0MQ has both thread safe socket type and _not_ thread safe socket types.  
-Applications MUST NOT use a _not_ thread safe socket from multiple threads under any circumstances.  
-Doing so results in undefined behaviour.  
+    Following are the thread safe sockets:  
+        - `ZMQ_CLIENT`  
+        - `ZMQ_SERVER`  
+        - `ZMQ_DISH`  
+        - `ZMQ_RADIO`  
+        - `ZMQ_SCATTER`  
+        - `ZMQ_GATHER`  
+        - `ZMQ_PEER`  
+        - `ZMQ_CHANNEL`  
 
-Following are the thread safe sockets:  
-* ZMQ_CLIENT
-* ZMQ_SERVER
-* ZMQ_DISH
-* ZMQ_RADIO
-* ZMQ_SCATTER
-* ZMQ_GATHER
-* ZMQ_PEER
-* ZMQ_CHANNEL
-
-* Socket types
-
-The following sections present the socket types defined by 0MQ,  
-grouped by the general _messaging pattern_ which is built from related socket types.
+- Socket types  
+    The following sections present the socket types defined by 0MQ, grouped by the general _messaging pattern_ which is built from related socket types.  
 
 
 ### Client-server pattern
