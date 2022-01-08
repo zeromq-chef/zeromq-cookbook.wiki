@@ -23,7 +23,13 @@
 [zmq_ctx_set_ext](API-zmq_ctx_set_ext)  
 
 [zmq_msg_init](API-zmq_msg_init)  
-[zmq_msg_init_buffer](API-zmq_msg_init_buffer)  
+[zmq_msg_init_buffer](API-zmq_msg_init_buffer)    
+[zmq_msg_init_data](API-zmq_msg_init_data)  
+[zmq_msg_init_size](API-zmq_msg_init_size)  
+[zmq_msg_recv](API-zmq_msg_init_size)  
+[zmq_msg_send](API-zmq_msg_send)  
+[zmq_socket](API-zmq_socket)  
+
 
 -----
 # 기타
