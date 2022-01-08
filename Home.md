@@ -17,11 +17,10 @@
 [zmq_ctx_new](API-zmq_ctx_new)  
 [zmq_ctx_term](API-zmq_ctx_term) (deprecated: ~~[zmq_ctx_destroy](API-zmq_ctx_destroy)~~ )  
 [zmq_ctx_shutdown](API-zmq_ctx_shutdown)  
-
 [zmq_ctx_set](API-zmq_ctx_set)  
-[zmq_ctx_set_ext](API-zmq_ctx_set_ext)  
 [zmq_ctx_get](API-zmq_ctx_get)  
 [zmq_ctx_get_ext](API-zmq_ctx_get_ext)  
+[zmq_ctx_set_ext](API-zmq_ctx_set_ext)  
 
 [zmq_msg_init](API-zmq_msg_init)  
 [zmq_msg_init_buffer](API-zmq_msg_init_buffer)  
