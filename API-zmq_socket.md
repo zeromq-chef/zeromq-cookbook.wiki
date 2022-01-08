@@ -468,12 +468,12 @@ Action in mute state:: Drop
     The ZMQ_SNDMORE flag is required for routing id frames but is ignored on data frames.  
 
     - Summary of ZMQ_STREAM characteristics
-    Compatible peer sockets:: none.
-    Direction:: Bidirectional
-    Send/receive pattern:: Unrestricted
-    Outgoing routing strategy:: See text
-    Incoming routing strategy:: Fair-queued
-    Action in mute state:: EAGAIN
+    Compatible peer sockets:: none.  
+    Direction:: Bidirectional  
+    Send/receive pattern:: Unrestricted  
+    Outgoing routing strategy:: See text  
+    Incoming routing strategy:: Fair-queued  
+    Action in mute state:: EAGAIN  
 
 ### Request-reply pattern
     The request-reply pattern is used for sending requests from a ZMQ_REQ _client_  
@@ -490,28 +490,23 @@ Action in mute state:: Drop
     is no service available, then any send operation on the socket shall block until  
     at least one _service_ becomes available. The REQ socket shall not discard messages.  
 
-    - Summary of ZMQ_REQ characteristics
-    Compatible peer sockets:: 'ZMQ_REP', 'ZMQ_ROUTER'
-    Direction:: Bidirectional
-    Send/receive pattern:: Send, Receive, Send, Receive, ...
-    Outgoing routing strategy:: Round-robin
-    Incoming routing strategy:: Last peer
-    Action in mute state:: Block
+    - Summary of ZMQ_REQ characteristics  
+        - Compatible peer sockets:: 'ZMQ_REP', 'ZMQ_ROUTER'  
+        - Direction:: Bidirectional  
+        - Send/receive pattern:: Send, Receive, Send, Receive, ...  
+        - Outgoing routing strategy:: Round-robin  
+        - Incoming routing strategy:: Last peer  
+        - Action in mute state:: Block  
 
 - ZMQ_REP
-    - A socket of type 'ZMQ_REP' is used by a _service_ to receive requests from and
-    send replies to a _client_. This socket type allows only an alternating
-    sequence of _zmq_recv(request)_ and subsequent _zmq_send(reply)_ calls. Each
-    request received is fair-queued from among all _clients_, and each reply sent
-    is routed to the _client_ that issued the last request. If the original
-    requester does not exist any more the reply is silently discarded.
+    - A socket of type 'ZMQ_REP' is used by a _service_ to receive requests from and send replies to a _client_. This socket type allows only an alternating sequence of _zmq_recv(request)_ and subsequent _zmq_send(reply)_ calls. Each request received is fair-queued from among all _clients_, and each reply sent is routed to the _client_ that issued the last request. If the original requester does not exist any more the reply is silently discarded.
 
-    - Summary of ZMQ_REP characteristics
-    Compatible peer sockets:: 'ZMQ_REQ', 'ZMQ_DEALER'
-    Direction:: Bidirectional
-    Send/receive pattern:: Receive, Send, Receive, Send, ...
-    Incoming routing strategy:: Fair-queued
-    Outgoing routing strategy:: Last peer
+    - Summary of ZMQ_REP characteristics  
+        - Compatible peer sockets:: 'ZMQ_REQ', 'ZMQ_DEALER'  
+        - Direction:: Bidirectional  
+        - Send/receive pattern:: Receive, Send, Receive, Send, ...  
+        - Incoming routing strategy:: Fair-queued  
+        - Outgoing routing strategy:: Last peer  
 
 - ZMQ_DEALER
     - A socket of type 'ZMQ_DEALER' is an advanced pattern used for extending
