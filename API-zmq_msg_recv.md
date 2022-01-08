@@ -9,7 +9,7 @@ zmq_msg_recv - receive a message part from a socket
 
 ### SYNOPSIS
 ```c
-int zmq_msg_recv (zmq_msg_t '*msg', void '*socket', int 'flags');
+int zmq_msg_recv (zmq_msg_t *msg, void *socket, int flags);
 ```
 
 
