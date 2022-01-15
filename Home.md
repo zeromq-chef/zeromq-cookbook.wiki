@@ -8,6 +8,7 @@
 [1 Basics](1-Basics)  
 [1.1 Hello World (REQ-REP pattern)](1.1-Hello-World-(REQ-REP))  
 [1.2 A Minor Note on Strings](1.2-A-Minor-Note-on-Strings)  
+[1.3 Getting the Message Out](1.3-Getting-the-Message-Out)  
 
 ## PartII. Software Engineering Using 0MQ  
 
