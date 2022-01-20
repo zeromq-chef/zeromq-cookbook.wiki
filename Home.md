@@ -6,9 +6,13 @@
 ## PartI. Learning to Work with 0MQ  
 
 [1 Basics](1-Basics)  
-[1.1 Hello World (REQ-REP pattern)](1.1-Hello-World-(REQ-REP))  
-[1.2 A Minor Note on Strings](1.2-A-Minor-Note-on-Strings)  
-[1.3 Getting the Message Out](1.3-Getting-the-Message-Out)  
+  * [1.1 Hello World (REQ-REP pattern)](1.1-Hello-World-(REQ-REP))  
+  * [1.2 A Minor Note on Strings](1.2-A-Minor-Note-on-Strings)  
+  * [1.3 Getting the Message Out](1.3-Getting-the-Message-Out)  
+  * [1.4 Divide and Conquer](1.4-Divide-and-Conquer)  
+  * [1.5 Programming with ØMQ](1.5-Programming-with-ØMQ)  
+    * [1.5.1 Getting the Context Right](1.5.1-Getting-the-Context-Right)  
+    * [1.5.2 Making a Clean Exit](1.5.1-Making-a-Clean-Exit)  
 
 ## PartII. Software Engineering Using 0MQ  
 
