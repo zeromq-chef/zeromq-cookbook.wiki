@@ -30,8 +30,15 @@
       * [2.2.5.2 A Request Reply Broker](2.2.5.2-A-Request-Reply-Broker)  
       * [2.2.5.3 Built in Devices](2.2.5.3-Built-in-Devices)  
   * [2.3 Handling Errors and ETERM](2.3-Handling-Errors-and-ETERM)  
-  * [2.4 Handling Interrupt Signals](2.4-Handling-Interrupt-Signals)
+  * [2.4 Handling Interrupt Signals](2.4-Handling-Interrupt-Signals)  
   * [2.5 Detecting Memory Leaks](2.5-Detecting-Memory-Leaks)  
+  * [2.6 Multithreading with 0MQ](2.6-Multithreading-with-0MQ)  
+  * [2.7 Signaling between Threads](2.7-Signaling-between-Threads)  
+  * [2.8 Node Coordination](2.8-Node-Coordination)  
+  * [2.9 Zero Copy](2.9-Zero-Copy)  
+  * [2.10 Transient vs Durable Sockets](2.10-Transient-vs-Durable-Sockets)  
+  * [2.11 Pub-sub Message Envelopes](2.11-Pub-sub-Message-Envelopes)  
+  * [2.12 (Semi-)Durable Subscribers and High-Water Marks](2.12-Durable-Subscribers-and-High-Water-Marks)  
 
 
 ## PartII. Software Engineering Using 0MQ  
