@@ -1,8 +1,6 @@
 -----
 # Cookbook  
 
-
-
 ## PartI. Learning to Work with 0MQ  
 
 [Chapter 1. Basics](1-Basics)  
@@ -18,8 +16,13 @@
   * [1.8 Missing Message Problem Solver](1.8-Missing-Message-Problem-Solver)  
   * [1.9 Warning Unstable Paradigms](1.9-Warning-Unstable-Paradigms)  
 
-
 [Chapter 2. Intermediate Stuff](2-Intermediate-Stuff)  
+  * [2.1 The Socket API](2.1-The-Socket-API)  
+    * [2.1.1 Plugging Sockets Into the Topology](2.1.1-Plugging-Sockets-Into-the-Topology)  
+    * [2.1.2 Using sockets to Carry Data](2.1.2-Using-sockets-to-Carry-Data)  
+    * [2.1.3 Unicast Transports](2.1.3-Unicast-Transports)  
+    * [2.1.4 0MQ is Not a Neutral Carrier](2.1.4-0MQ-is-Not-a-Neutral-Carrier)  
+    * [2.1.5 I/O Threads](2.1.5-I-O-Threads)  
   * [2.2 Core Messaging Patterns](2.2-Core-Messaging-Patterns)  
     * [2.2.1 High-level Messaging Patterns](2.2.1-High-level-Messaging-Patterns)  
     * [2.2.2 Working with Messages](2.2.2-Working-with-Messages)  
@@ -39,6 +42,8 @@
   * [2.10 Transient vs Durable Sockets](2.10-Transient-vs-Durable-Sockets)  
   * [2.11 Pub-sub Message Envelopes](2.11-Pub-sub-Message-Envelopes)  
   * [2.12 (Semi-)Durable Subscribers and High-Water Marks](2.12-Durable-Subscribers-and-High-Water-Marks)  
+
+
 
 
 ## PartII. Software Engineering Using 0MQ  
