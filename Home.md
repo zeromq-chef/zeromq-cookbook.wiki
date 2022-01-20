@@ -5,7 +5,7 @@
 
 ## PartI. Learning to Work with 0MQ  
 
-[1 Basics](1-Basics)  
+[Chapter 1. Basics](1-Basics)  
   * [1.1 Hello World (REQ-REP pattern)](1.1-Hello-World-(REQ-REP))  
   * [1.2 A Minor Note on Strings](1.2-A-Minor-Note-on-Strings)  
   * [1.3 Getting the Message Out](1.3-Getting-the-Message-Out)  
@@ -13,6 +13,26 @@
   * [1.5 Programming with ØMQ](1.5-Programming-with-ØMQ)  
     * [1.5.1 Getting the Context Right](1.5.1-Getting-the-Context-Right)  
     * [1.5.2 Making a Clean Exit](1.5.1-Making-a-Clean-Exit)  
+  * [1.6 Why We Needed 0MQ](1.6-Why-We-Needed-0MQ)  
+  * [1.7 Socket Scalability](1.7-Socket-Scalability)  
+  * [1.8 Missing Message Problem Solver](1.8-Missing-Message-Problem-Solver)  
+  * [1.9 Warning Unstable Paradigms](1.9-Warning-Unstable-Paradigms)  
+
+
+[Chapter 2. Intermediate Stuff](2-Intermediate-Stuff)  
+  * [2.2 Core Messaging Patterns](2.2-Core-Messaging-Patterns)  
+    * [2.2.1 High-level Messaging Patterns](2.2.1-High-level-Messaging-Patterns)  
+    * [2.2.2 Working with Messages](2.2.2-Working-with-Messages)  
+    * [2.2.3 Handling Multiple Sockets](2.2.3-Handling-Multiple-Sockets)  
+    * [2.2.4 Multipart Messages](2.2.4-Multipart-Messages)  
+    * [2.2.5 Intermediates and Devices](2.2.5-Intermediates-and-Devices)  
+      * [2.2.5.1 A Publish Subscribe Proxy Server](2.2.5.1-A-Publish-Subscribe-Proxy-Server)  
+      * [2.2.5.2 A Request Reply Broker](2.2.5.2-A-Request-Reply-Broker)  
+      * [2.2.5.3 Built in Devices](2.2.5.3-Built-in-Devices)  
+  * [2.3 Handling Errors and ETERM](2.3-Handling-Errors-and-ETERM)  
+  * [2.4 Handling Interrupt Signals](2.4-Handling-Interrupt-Signals)
+  * [2.5 Detecting Memory Leaks](2.5-Detecting-Memory-Leaks)  
+
 
 ## PartII. Software Engineering Using 0MQ  
 
