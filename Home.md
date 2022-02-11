@@ -44,7 +44,7 @@
   * [2.12 (Semi-)Durable Subscribers and High-Water Marks](2.12-Durable-Subscribers-and-High-Water-Marks)  
 
 [Chapter 3. Advanced Request-Reply Patterns](3-Advanced-Request-Reply-Patterns)  
-  * [3.1 Request-Reply Envelopes](3.1-Request-Reply-Envelopes)  
+  * [3.1 Request-Reply Mechanisms](3.1-The-Request-Reply-Mechanisms)  
   * [3.2 Custom Request-Reply Routing](3.2-Custom-Request-Reply-Routing)  
   * [3.3 Router-to-Dealer Routing](3.3-Router-to-Dealer-Routing)  
   * [3.4 Least-Recently Used Routing (LRU Pattern)](3.4-Least-Recently-Used-Routing-LRU-Pattern)  
